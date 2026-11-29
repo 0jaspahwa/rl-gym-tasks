@@ -57,7 +57,7 @@ planted `pytest.py` or `httpx.py` in `/app` cannot shadow the real ones.
 | Run | Result |
 |---|---|
 | Do-nothing agent (`-a nop`) | 0.0 |
-| Reference solution (`-a oracle`) | 1.0 |
+| Reference solution (`-a oracle`, 5 attempts) | 1.0 in 5/5 |
 | Near-miss: everything except hiding drafts from the list | 0.0 (2 tests fail) |
 
 ### Run it
